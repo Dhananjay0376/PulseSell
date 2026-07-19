@@ -1,0 +1,102 @@
+[
+  {
+    "sessionId": "sess_01",
+    "stage": "started",
+    "timestamp": "2026-07-19T01:00:00.000Z"
+  },
+  {
+    "sessionId": "sess_02",
+    "stage": "started",
+    "timestamp": "2026-07-19T01:15:00.000Z"
+  },
+  {
+    "sessionId": "sess_03",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T01:30:00.000Z"
+  },
+  {
+    "sessionId": "sess_04",
+    "stage": "recommended",
+    "timestamp": "2026-07-19T01:45:00.000Z"
+  },
+  {
+    "sessionId": "sess_05",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T02:00:00.000Z"
+  },
+  {
+    "sessionId": "sess_06",
+    "stage": "started",
+    "timestamp": "2026-07-19T02:15:00.000Z"
+  },
+  {
+    "sessionId": "sess_07",
+    "stage": "recommended",
+    "timestamp": "2026-07-19T02:30:00.000Z"
+  },
+  {
+    "sessionId": "sess_08",
+    "stage": "started",
+    "timestamp": "2026-07-19T02:45:00.000Z"
+  },
+  {
+    "sessionId": "sess_09",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T03:00:00.000Z"
+  },
+  {
+    "sessionId": "sess_10",
+    "stage": "started",
+    "timestamp": "2026-07-19T03:15:00.000Z"
+  },
+  {
+    "sessionId": "sess_11",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T03:30:00.000Z"
+  },
+  {
+    "sessionId": "sess_12",
+    "stage": "recommended",
+    "timestamp": "2026-07-19T03:45:00.000Z"
+  },
+  {
+    "sessionId": "sess_13",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T04:00:00.000Z"
+  },
+  {
+    "sessionId": "sess_14",
+    "stage": "started",
+    "timestamp": "2026-07-19T04:15:00.000Z"
+  },
+  {
+    "sessionId": "sess_15",
+    "stage": "recommended",
+    "timestamp": "2026-07-19T04:30:00.000Z"
+  },
+  {
+    "sessionId": "sess_16",
+    "stage": "started",
+    "timestamp": "2026-07-19T04:45:00.000Z"
+  },
+  {
+    "sessionId": "sess_17",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T05:00:00.000Z"
+  },
+  {
+    "sessionId": "sess_18",
+    "stage": "started",
+    "timestamp": "2026-07-19T05:15:00.000Z"
+  },
+  {
+    "sessionId": "sess_19",
+    "stage": "qualified",
+    "timestamp": "2026-07-19T05:30:00.000Z"
+  },
+  {
+    "sessionId": "sess_20",
+    "stage": "recommended",
+    "timestamp": "2026-07-19T05:45:00.000Z"
+  }
+]

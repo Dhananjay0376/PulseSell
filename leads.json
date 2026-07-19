@@ -1,0 +1,134 @@
+[
+  {
+    "id": "lead_1",
+    "name": "Sarah Jenkins",
+    "email": "sarah.jenkins@nexustech.io",
+    "intent_summary": "Expressed high interest in automated lead qualification. Handled pricing objection: explained value of sheets-CRM integration. Recommending Premium Core Suite.",
+    "score": 85,
+    "tag": "hot",
+    "timestamp": "2026-07-18T14:32:00.000Z",
+    "notified": true,
+    "sheetsSynced": true
+  },
+  {
+    "id": "lead_2",
+    "name": "Marcus Vance",
+    "email": "m.vance@vancemedia.com",
+    "intent_summary": "Looking for lightweight chat widget to reduce manual booking friction. Budget range is moderate ($200-$500). Qualified as highly warm lead.",
+    "score": 75,
+    "tag": "hot",
+    "timestamp": "2026-07-18T16:15:22.000Z",
+    "notified": true,
+    "sheetsSynced": true
+  },
+  {
+    "id": "lead_3",
+    "name": "Aria Thorne",
+    "email": "aria@bloomdesign.co",
+    "intent_summary": "Creative agency asking about custom CSS styling options for the embedded widget. Wants subtle animations and branding matching forest-ink theme.",
+    "score": 60,
+    "tag": "warm",
+    "timestamp": "2026-07-18T19:04:11.000Z",
+    "notified": true,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_4",
+    "name": "David Cho",
+    "email": "dcho@vertexpartners.net",
+    "intent_summary": "Enterprise manager inquiring about data security and storage regulations. Handled objection regarding local-only storage. Score reflects deep tech qualification.",
+    "score": 90,
+    "tag": "hot",
+    "timestamp": "2026-07-18T21:40:05.000Z",
+    "notified": true,
+    "sheetsSynced": true
+  },
+  {
+    "id": "lead_5",
+    "name": "Elena Rostova",
+    "email": "elena.rostova@travelsphere.org",
+    "intent_summary": "Requested information on multi-language support. Currently exploring alternatives but has urgent deployment requirement (within 1 week).",
+    "score": 55,
+    "tag": "warm",
+    "timestamp": "2026-07-19T01:10:30.000Z",
+    "notified": false,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_6",
+    "name": "Julian Finch",
+    "email": "finch_j@cloudscale.sh",
+    "intent_summary": "DevOps consultant looking for automated sheets routing. Low budget objection handled by outlining Starter subscription pricing.",
+    "score": 45,
+    "tag": "warm",
+    "timestamp": "2026-07-19T02:22:15.000Z",
+    "notified": true,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_7",
+    "name": "Samantha Wu",
+    "email": "sam@wuentertainment.com",
+    "intent_summary": "Inquired about human agent escalation. Received immediate response detailing real-time routing capability. High engagement on pricing details.",
+    "score": 70,
+    "tag": "hot",
+    "timestamp": "2026-07-19T03:05:00.000Z",
+    "notified": true,
+    "sheetsSynced": true
+  },
+  {
+    "id": "lead_8",
+    "name": "Arthur Pendelton",
+    "email": "arthur@royalestates.co.uk",
+    "intent_summary": "UK real estate broker looking to capture warm property buyers off-hours. Requested detailed case study links.",
+    "score": 40,
+    "tag": "warm",
+    "timestamp": "2026-07-19T04:12:45.000Z",
+    "notified": true,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_9",
+    "name": "Chloe Vance",
+    "email": "chloe.vance@luxestyles.com",
+    "intent_summary": "E-commerce owner looking to defuse returns objections via interactive guide. Highly qualified fit for retail flow templates.",
+    "score": 80,
+    "tag": "hot",
+    "timestamp": "2026-07-19T05:01:12.000Z",
+    "notified": true,
+    "sheetsSynced": true
+  },
+  {
+    "id": "lead_10",
+    "name": "Nikhil Mehta",
+    "email": "nikhil@fintechcore.in",
+    "intent_summary": "Financial advisor asking about lead scoring accuracy. Low budget threshold but keen interest in integration.",
+    "score": 35,
+    "tag": "cold",
+    "timestamp": "2026-07-19T05:30:19.000Z",
+    "notified": false,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_11",
+    "name": "Olivia Martinez",
+    "email": "olivia.martinez@eduplus.net",
+    "intent_summary": "Educational institution rep wanting automated FAQ responses. Minimal immediate purchase intent.",
+    "score": 25,
+    "tag": "cold",
+    "timestamp": "2026-07-19T05:48:00.000Z",
+    "notified": true,
+    "sheetsSynced": false
+  },
+  {
+    "id": "lead_12",
+    "name": "Robert Chen",
+    "email": "robert@chencapital.vc",
+    "intent_summary": "VC firm exploring conversational lead-generation SaaS for portfolio companies. Strategic interest rather than direct buyer.",
+    "score": 30,
+    "tag": "cold",
+    "timestamp": "2026-07-19T06:10:22.000Z",
+    "notified": true,
+    "sheetsSynced": false
+  }
+]

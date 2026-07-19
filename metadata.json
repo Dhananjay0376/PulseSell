@@ -1,0 +1,6 @@
+{
+  "name": "PulseSell",
+  "description": "An embeddable, AI-powered Sales Bot that qualifies leads, handles objections, recommends products, and captures warm leads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
